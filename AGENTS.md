@@ -55,3 +55,4 @@ Applies to every agent (Grok, ChatGPT, Codex / GPT-6.2 Astra, Cursor) in every U
 
 - This public repository distributes the P.180 DCS release ZIP files. The P.180 source stays in the private UNSAFEdcs/p180-dcs repository, whose project rules apply to P.180 development.
 - Do not publish, replace or delete a release without matg's explicit ok. Docs/rules-only changes follow the common rule and may go directly to the default branch.
+- The owner confirmed on 20 December 2026 that the current P.180 pilots have been rebuilt and can ship with the runtime. Exclude legacy C130_*.dds and all other stock DCS files. Package P180/ and P1HH/ side by side, with the release version in both entry.lua files. Keep development sources and internal evidence private.
